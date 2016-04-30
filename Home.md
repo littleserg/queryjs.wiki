@@ -1,0 +1,1 @@
+Queryjs provides simple, SQL query-like builders so you almost do not need to learn new framework's syntax and features. Everything looks very similar to standard SQL queries, but based on javascript objects. Inspired by http://www.querydsl.com/
